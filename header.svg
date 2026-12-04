@@ -1,40 +1,111 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="420" height="45" viewBox="0 0 420 45">
+<svg xmlns="http://www.w3.org/2000/svg" width="680" height="215" viewBox="0 0 680 215">
   <style>
-    .text {
+    .title {
       font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
-      font-size: 22px;
+      font-size: 12px;
+      fill: #8b949e;
+    }
+    .greeting {
+      font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 20px;
       font-weight: 600;
-      fill: #3FB950;
+      fill: #3fb950;
     }
+    .term {
+      font-family: 'Fira Code', ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+      font-size: 14px;
+    }
+    .prompt { fill: #3fb950; font-weight: 600; }
+    .dir    { fill: #58a6ff; font-weight: 600; }
+    .muted  { fill: #8b949e; }
+    .cmd    { fill: #f0f6fc; }
+    .out    { fill: #c9d1d9; }
+
     .typing {
-      animation: typing 1.8s steps(19, end) forwards;
+      animation: typing 1.4s steps(19, end) forwards;
     }
-    .cursor {
-      fill: #3FB950;
+    .type-cursor {
+      fill: #3fb950;
       animation:
-        moveCursor 1.8s steps(19, end) forwards,
-        blink 0.9s step-end 1.8s infinite;
+        moveCursor 1.4s steps(19, end) forwards,
+        hideCursor 0.01s linear 1.45s forwards;
     }
+    .output {
+      opacity: 0;
+      animation: appear 0.01s linear 1.5s forwards;
+    }
+    .final-prompt {
+      opacity: 0;
+      animation: appear 0.01s linear 1.7s forwards;
+    }
+    .idle-cursor {
+      fill: #3fb950;
+      opacity: 0;
+      animation: blink 0.9s step-end 1.7s infinite;
+    }
+
     @keyframes typing {
       from { width: 0; }
-      to { width: 255px; }
+      to   { width: 232px; }
     }
     @keyframes moveCursor {
       from { transform: translateX(0); }
-      to { transform: translateX(255px); }
+      to   { transform: translateX(232px); }
+    }
+    @keyframes hideCursor {
+      to { opacity: 0; }
+    }
+    @keyframes appear {
+      to { opacity: 1; }
     }
     @keyframes blink {
-      0%, 50% { opacity: 1; }
+      0%, 50%   { opacity: 1; }
       51%, 100% { opacity: 0; }
     }
   </style>
 
   <defs>
     <clipPath id="reveal">
-      <rect class="typing" x="0" y="0" width="0" height="45" />
+      <rect class="typing" x="24" y="45" width="0" height="36" />
+    </clipPath>
+    <clipPath id="window">
+      <rect x="0.5" y="0.5" width="679" height="214" rx="10" />
     </clipPath>
   </defs>
 
-  <text x="0" y="30" class="text" clip-path="url(#reveal)">&gt; hello, i'm jeremy</text>
-  <rect class="cursor" x="2" y="12" width="11" height="22" />
+  
+  <g clip-path="url(#window)">
+    <rect x="0" y="0" width="680" height="215" fill="#0d1117" />
+    
+    <rect x="0" y="0" width="680" height="36" fill="#161b22" />
+    <line x1="0" y1="36" x2="680" y2="36" stroke="#30363d" stroke-width="1" />
+    <circle cx="20" cy="18" r="5.5" fill="#ff5f56" />
+    <circle cx="38" cy="18" r="5.5" fill="#ffbd2e" />
+    <circle cx="56" cy="18" r="5.5" fill="#27c93f" />
+    <text x="340" y="22" text-anchor="middle" class="title">jeremy@dlsu: ~</text>
+
+    
+    <text x="24" y="72" class="greeting" clip-path="url(#reveal)">&gt; hello, i'm jeremy</text>
+    <rect class="type-cursor" x="26" y="54" width="10" height="21" />
+
+    
+    <g class="output">
+      <text x="24" y="108" class="term">
+        <tspan class="prompt">jeremy@dlsu</tspan><tspan class="muted">:</tspan><tspan class="dir">~</tspan><tspan class="muted">$ </tspan><tspan class="cmd">whoami</tspan>
+      </text>
+      <text x="24" y="132" class="term out">cs undergrad @ dlsu (id 124)</text>
+      <text x="24" y="154" class="term out">mainly into backend, databases &amp; software architecture</text>
+    </g>
+
+    
+    <g class="final-prompt">
+      <text x="24" y="188" class="term">
+        <tspan class="prompt">jeremy@dlsu</tspan><tspan class="muted">:</tspan><tspan class="dir">~</tspan><tspan class="muted">$ </tspan>
+      </text>
+    </g>
+    <rect class="idle-cursor" x="154" y="175" width="8" height="16" />
+  </g>
+
+  
+  <rect x="0.5" y="0.5" width="679" height="214" rx="10" fill="none" stroke="#30363d" stroke-width="1" />
 </svg>
