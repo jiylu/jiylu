@@ -1,27 +1,23 @@
 <div align="center">
 
-# `ABOUT ME`
-### > hello, i'm `jeremy`
+
+### hello, i'm `jeremy`
+<!-- 
 `current id 124 @dlsu` <br/>
 `focusing on backend & databases`<br/>
 `soon to be swe / de`
-
+!-->
 <br/>
 
 <img src="https://imglink.cc/cdn/Sa6QZXkMw8.gif" height="300" />
 
-<!-- <p>
-  <img src="https://komarev.com/ghpvc/?username=jiylu&label=Profile%20views&color=0e75b6&style=flat" alt="jiylu" />
-</p> -->
 
----
-
-
+<!-- 
 ### `SOCIALS`
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/jeremy-leaño-5b9441311)
 [![Last.fm](https://img.shields.io/badge/LAST.FM-D51007?style=flat-square&logo=lastdotfm&logoColor=white)](https://www.last.fm/user/kwek12345)
-
+!-->
 
 ### `TECH STACK`
 
