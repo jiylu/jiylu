@@ -1,4 +1,5 @@
-### hello, i'm `jeremy`
+![hello, i'm jeremy](./header.svg)
+
 <!-- 
 `current id 124 @dlsu` <br/>
 `focusing on backend & databases`<br/>
@@ -15,28 +16,34 @@
 [![Last.fm](https://img.shields.io/badge/LAST.FM-D51007?style=flat-square&logo=lastdotfm&logoColor=white)](https://www.last.fm/user/kwek12345)
 !-->
 
-`languages`
+---
 
-![JavaScript](https://img.shields.io/badge/javascript-323330?style=flat-square&logo=javascript&logoColor=F7DF1E)
-![TypeScript](https://img.shields.io/badge/typescript-007ACC?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/python-3670A0?style=flat-square&logo=python&logoColor=ffdd54)
-![Java](https://img.shields.io/badge/java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+`jeremy@dlsu:~$ ls ./languages/`
 
-`frontend & backend`
+![JavaScript](https://img.shields.io/badge/javascript-161b22?style=flat-square&logo=javascript&logoColor=F7DF1E)
+![TypeScript](https://img.shields.io/badge/typescript-161b22?style=flat-square&logo=typescript&logoColor=3178C6)
+![Python](https://img.shields.io/badge/python-161b22?style=flat-square&logo=python&logoColor=ffdd54)
+![Java](https://img.shields.io/badge/java-161b22?style=flat-square&logo=openjdk&logoColor=ED8B00)
 
-![React](https://img.shields.io/badge/react-20232a?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/next.js-000000?style=flat-square&logo=next.js&logoColor=white)
-![Node.js](https://img.shields.io/badge/node.js-6DA55F?style=flat-square&logo=node.js&logoColor=white)
-![NestJS](https://img.shields.io/badge/nestjs-E0234E?style=flat-square&logo=nestjs&logoColor=white)
+`jeremy@dlsu:~$ ls ./frontend-and-backend/`
 
-`database & orm`
+![React](https://img.shields.io/badge/react-161b22?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/next.js-161b22?style=flat-square&logo=next.js&logoColor=white)
+![Node.js](https://img.shields.io/badge/node.js-161b22?style=flat-square&logo=node.js&logoColor=6DA55F)
+![NestJS](https://img.shields.io/badge/nestjs-161b22?style=flat-square&logo=nestjs&logoColor=E0234E)
 
-![PostgreSQL](https://img.shields.io/badge/postgres-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MySQL](https://img.shields.io/badge/mysql-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/mongodb-4ea94b?style=flat-square&logo=mongodb&logoColor=white)
-![Prisma](https://img.shields.io/badge/prisma-3982CE?style=flat-square&logo=prisma&logoColor=white)
+`jeremy@dlsu:~$ ls ./database-and-orm/`
 
-`infrastructure`
+![PostgreSQL](https://img.shields.io/badge/postgres-161b22?style=flat-square&logo=postgresql&logoColor=4169E1)
+![MySQL](https://img.shields.io/badge/mysql-161b22?style=flat-square&logo=mysql&logoColor=4479A1)
+![MongoDB](https://img.shields.io/badge/mongodb-161b22?style=flat-square&logo=mongodb&logoColor=4ea94b)
+![Prisma](https://img.shields.io/badge/prisma-161b22?style=flat-square&logo=prisma&logoColor=white)
 
-![Vercel](https://img.shields.io/badge/vercel-000000?style=flat-square&logo=vercel&logoColor=white)
-![Render](https://img.shields.io/badge/render-46E3B7?style=flat-square&logo=render&logoColor=white)
+`jeremy@dlsu:~$ ls ./infrastructure/`
+
+![Vercel](https://img.shields.io/badge/vercel-161b22?style=flat-square&logo=vercel&logoColor=white)
+![Render](https://img.shields.io/badge/render-161b22?style=flat-square&logo=render&logoColor=46E3B7)
+
+---
+
+`jeremy@dlsu:~$ exit`
